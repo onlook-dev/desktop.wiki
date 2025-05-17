@@ -51,6 +51,6 @@ bun dev
 
 Certain env variables will enable extra features for the app such as authentication, AI, analytics, etc. If .env.example files exists, copy and rename the file .env and fill in the API keys for the feature you'd like to enable.
 
-Example: [https://github.com/onlook-dev/onlook/blob/main/apps/studio/.env.example](https://github.com/onlook-dev/onlook/blob/main/apps/studio/.env.example)
+Example: [https://github.com/onlook-dev/desktop/blob/main/apps/studio/.env.example](https://github.com/onlook-dev/desktop/blob/main/apps/studio/.env.example)
 
 The app will still work with no env variables enabled.
