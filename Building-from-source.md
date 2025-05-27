@@ -7,7 +7,7 @@ Our preferred Node runtime is [Bun](https://bun.sh/) (better alternative to npm)
 
 2. Clone the repo from GitHub
 ```
-git clone https://github.com/onlook-dev/onlook.git
+git clone https://github.com/onlook-dev/desktop.git
 ```
 
 ### Linux/MacOS
@@ -32,7 +32,7 @@ bun install --global --production windows-build-tools
 Navigate to the repo
 
 ```
-cd onlook
+cd desktop
 ```
 
 Run install command
